@@ -14,6 +14,13 @@ Bahasa Pemrograman : PHP
 
 Database : MySQL / MariaDB 
 
+## Video dan Demo Aplikasi
+
+- **Video Demonstrasi YouTube:** [Masukkan link video]
+- **Demo Online:** https://febryviadeyanur-uas.freedev.app
+- **Akun Admin:** admin@gmail.com (password :)
+- **Akun User:** Yuyu@gmail.com, aisha@gmail.com (password: 12345678)
+
 ## Deskripsi Proyek
 
 Aplikasi Modular PHP merupakan aplikasi berbasis web yang dikembangkan menggunakan bahasa pemrograman PHP dengan menerapkan konsep Object-Oriented Programming (OOP). Pengembangan aplikasi ini bertujuan untuk menerapkan konsep pemrograman berorientasi objek dalam pembuatan aplikasi web, mulai dari penggunaan class dan object, pengelolaan formulir, koneksi database, hingga penyusunan aplikasi menggunakan struktur modular.
@@ -506,13 +513,6 @@ Screenshot berikut memperlihatkan halaman dan hasil pengujian fitur aplikasi. Se
 ### Tampilan Menu Mobile User
 
 ![Tampilan Menu Mobile User](screenshots%20UAS/38-mobile-menu-user.webp)
-
-## Video dan Demo Aplikasi
-
-- **Video Demonstrasi YouTube:** [Masukkan link video]
-- **Demo Online:** [Masukkan link jika tersedia]
-- **Akun Admin:** [Masukkan username/email dan password demo]
-- **Akun User:** [Masukkan username/email dan password demo]
 
 ## Kesimpulan
 
