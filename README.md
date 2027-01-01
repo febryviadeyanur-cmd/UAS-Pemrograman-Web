@@ -16,9 +16,9 @@ Database : MySQL / MariaDB
 
 ## Video dan Demo Aplikasi
 
-- **Video Demonstrasi YouTube:** [Masukkan link video]
+- **Video Demonstrasi YouTube:** https://youtu.be/RgR3WvuBres?si=x7_8dJGN6cOggUn4
 - **Demo Online:** https://febryviadeyanur-uas.freedev.app
-- **Akun Admin:** admin@gmail.com (password :)
+- **Akun Admin:** admin@gmail.com (password: Violetkyo)
 - **Akun User:** Yuyu@gmail.com, aisha@gmail.com (password: 12345678)
 
 ## Deskripsi Proyek
